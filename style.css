@@ -169,3 +169,6 @@ table.spec th { background: var(--green); color: var(--cream); font-weight: 600;
 .cta-box { background: var(--green); color: var(--cream); border-radius: 24px; padding: 32px; margin-top: 48px; }
 .cta-box h2 { color: var(--cream); margin: 0 0 10px; }
 .cta-box p { color: rgba(251,246,236,.85); }
+
+.head p a { color: var(--rust); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.head p a:hover { color: var(--green); }
