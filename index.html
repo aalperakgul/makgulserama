@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MakgulSerama · Malezya Serama Yetiştiriciliği</title>
+<meta name="description" content="2010'dan beri sadece Malezya Serama yetiştiriyoruz. Dünyanın en küçük tavuk ırkı: kuluçkalık yumurta, civciv ve damızlık. Türkiye'ye ve yurt dışına gönderim.">
+<meta property="og:title" content="MakgulSerama · Malezya Serama">
+<meta property="og:description" content="2010'dan beri sadece Malezya Serama. Dünyanın en küçük tavuğu.">
+<meta property="og:image" content="https://static.wixstatic.com/media/3ebbbc_a7c526685ad24be1863d5b9764eea110~mv2.jpg/v1/fill/w_1200,h_630,al_c,q_80,enc_auto/makgulserama.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FBF6EC;
+    --paper: #F3EBDA;
+    --ink: #1F2A22;
+    --soft: #55605A;
+    --green: #2F4A35;
+    --green-2: #3E6046;
+    --rust: #C2562B;
+    --gold: #E0A93B;
+    --wa: #1FA855;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--cream); color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  h1, h2, h3 { font-family: Fraunces, Georgia, serif; line-height: 1.1; margin: 0; font-weight: 700; }
+  .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--rust); }
+
+  /* Header */
+  header { position: sticky; top: 0; z-index: 20; background: rgba(251,246,236,.92); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(31,42,34,.08); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+  .logo { font-family: Fraunces, serif; font-size: 22px; font-weight: 700; text-decoration: none; color: var(--green); }
+  .logo span { color: var(--rust); }
+  .links { display: flex; gap: 26px; font-size: 15px; font-weight: 500; }
+  .links a { text-decoration: none; color: var(--soft); }
+  .links a:hover { color: var(--ink); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 15px; transition: transform .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 8px 22px rgba(31,168,85,.28); }
+  .btn-ghost { border: 1.5px solid currentColor; color: var(--green); }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .nav .btn { padding: 10px 16px; font-size: 14px; }
+
+  /* Hero */
+  .hero { padding: 56px 0 72px; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; }
+  .hero h1 { font-size: clamp(40px, 6vw, 68px); color: var(--green); margin: 14px 0 18px; }
+  .hero h1 em { font-style: normal; color: var(--rust); }
+  .hero p.lead { font-size: 19px; color: var(--soft); max-width: 520px; margin: 0 0 30px; }
+  .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-photo { position: relative; }
+  .hero-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 28px; box-shadow: 0 30px 60px -30px rgba(31,42,34,.45); }
+  .badge { position: absolute; left: -22px; bottom: 34px; background: #fff; border-radius: 16px; padding: 14px 18px; box-shadow: 0 16px 40px -18px rgba(31,42,34,.4); }
+  .badge b { display: block; font-family: Fraunces, serif; font-size: 26px; color: var(--green); line-height: 1; }
+  .badge span { font-size: 13px; color: var(--soft); }
+
+  /* Facts */
+  .facts { background: var(--green); color: #F3EBDA; }
+  .facts-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .fact { padding: 30px 24px; border-left: 1px solid rgba(243,235,218,.15); }
+  .fact:first-child { border-left: 0; }
+  .fact b { display: block; font-family: Fraunces, serif; font-size: 30px; color: var(--gold); }
+  .fact span { font-size: 15px; opacity: .85; }
+
+  section.block { padding: 88px 0; }
+  .head { max-width: 640px; margin-bottom: 40px; }
+  .head h2 { font-size: clamp(32px, 4.2vw, 46px); color: var(--green); margin-top: 10px; }
+  .head p { color: var(--soft); font-size: 17px; margin: 14px 0 0; }
+
+  /* Offer */
+  .offer { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .card { background: #fff; border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; border: 1px solid rgba(31,42,34,.07); }
+  .card img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+  .card .body { padding: 18px 18px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card h3 { font-size: 22px; color: var(--green); }
+  .card p { margin: 0; color: var(--soft); font-size: 15px; flex: 1; }
+  .card a { font-weight: 600; color: var(--rust); text-decoration: none; font-size: 15px; }
+  .note { margin-top: 22px; font-size: 15px; color: var(--soft); }
+
+  /* Why */
+  .why { background: var(--paper); }
+  .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .why-grid img { border-radius: 24px; aspect-ratio: 1; object-fit: cover; width: 100%; }
+  .why-list { display: grid; gap: 22px; margin-top: 28px; }
+  .why-item { display: grid; grid-template-columns: 44px 1fr; gap: 14px; }
+  .why-item i { width: 44px; height: 44px; border-radius: 12px; background: var(--green); color: var(--gold); display: grid; place-items: center; font-style: normal; font-family: Fraunces, serif; font-weight: 700; }
+  .why-item h3 { font-family: Inter, sans-serif; font-size: 17px; font-weight: 600; margin-bottom: 2px; }
+  .why-item p { margin: 0; color: var(--soft); font-size: 15px; }
+
+  /* Gallery */
+  .gallery { columns: 4 220px; column-gap: 14px; }
+  .gallery a { display: block; margin-bottom: 14px; border-radius: 14px; overflow: hidden; break-inside: avoid; cursor: zoom-in; }
+  .gallery img { width: 100%; transition: transform .4s ease; }
+  .gallery a:hover img { transform: scale(1.04); }
+  .videos { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 30px; }
+  .videos video { width: 100%; border-radius: 16px; background: #000; aspect-ratio: 9/16; max-height: 560px; object-fit: cover; }
+
+  /* FAQ */
+  .faq { max-width: 780px; }
+  details { background: #fff; border-radius: 14px; padding: 18px 22px; margin-bottom: 12px; border: 1px solid rgba(31,42,34,.07); }
+  summary { cursor: pointer; font-weight: 600; font-size: 17px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; color: var(--rust); font-size: 22px; line-height: 1; }
+  details[open] summary::after { content: '–'; }
+  details p { margin: 12px 0 2px; color: var(--soft); }
+
+  /* Contact */
+  .contact { background: var(--green); color: var(--cream); border-radius: 32px; padding: 64px 56px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
+  .contact h2 { font-size: clamp(32px, 4vw, 46px); color: var(--cream); }
+  .contact p { color: rgba(251,246,236,.8); font-size: 17px; }
+  .socials { display: grid; gap: 10px; }
+  .socials a { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 14px; background: rgba(251,246,236,.08); text-decoration: none; font-weight: 500; }
+  .socials a:hover { background: rgba(251,246,236,.15); }
+  .socials svg { width: 22px; height: 22px; flex: none; }
+
+  footer { padding: 40px 0 110px; color: var(--soft); font-size: 14px; text-align: center; }
+
+  .fab { position: fixed; right: 18px; bottom: 18px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; background: var(--wa); display: grid; place-items: center; box-shadow: 0 12px 30px rgba(31,168,85,.45); }
+  .fab svg { width: 32px; height: 32px; }
+
+  /* Lightbox */
+  .lb { position: fixed; inset: 0; background: rgba(15,20,16,.92); display: none; align-items: center; justify-content: center; z-index: 50; padding: 20px; }
+  .lb.on { display: flex; }
+  .lb img { max-height: 90vh; max-width: 100%; border-radius: 12px; }
+  .lb button { position: absolute; top: 16px; right: 16px; background: none; border: 0; color: #fff; font-size: 34px; cursor: pointer; }
+
+  @media (max-width: 900px) {
+    .links { display: none; }
+    .hero { padding-top: 28px; }
+    .hero-grid, .why-grid, .contact { grid-template-columns: 1fr; }
+    .hero-photo { order: -1; }
+    .hero-photo img { aspect-ratio: 4/3; }
+    .badge { left: 14px; bottom: 14px; }
+    .offer { grid-template-columns: 1fr 1fr; }
+    .facts-grid { grid-template-columns: 1fr; }
+    .fact { border-left: 0; border-top: 1px solid rgba(243,235,218,.15); padding: 20px 4px; }
+    .fact:first-child { border-top: 0; }
+    section.block { padding: 64px 0; }
+    .contact { padding: 40px 24px; border-radius: 24px; }
+  }
+  @media (max-width: 520px) {
+    .offer { grid-template-columns: 1fr; }
+    .card img { aspect-ratio: 4/3; }
+    .videos { grid-template-columns: 1fr; }
+    .nav .btn span { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Makgul<span>Serama</span></a>
+    <nav class="links">
+      <a href="#satis">Satış</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#sss">Sık Sorulanlar</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/905065595746?text=Merhaba%2C%20serama%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.8 2-1.5.3-.7.3-1.4.2-1.5 0-.2-.2-.2-.5-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">2010'dan beri · Sadece Malezya Serama</div>
+        <h1>Dünyanın en küçük tavuğu, <em>en büyük karakteri.</em></h1>
+        <p class="lead">Malezya Serama, yetişkinken çoğu zaman yarım kilonun altında kalan, dik duruşu ve cesur tavrıyla tanınan bir süs tavuğu ırkı. Biz 2010'dan beri sadece bu ırkı yetiştiriyor, Türkiye'nin her yerine ve yurt dışına gönderiyoruz.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/905065595746?text=Merhaba%2C%20serama%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.8 2-1.5.3-.7.3-1.4.2-1.5 0-.2-.2-.2-.5-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg>
+            WhatsApp'tan sor
+          </a>
+          <a class="btn btn-ghost" href="#galeri">Kuşları gör</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://static.wixstatic.com/media/3ebbbc_a7c526685ad24be1863d5b9764eea110~mv2.jpg/v1/fill/w_1000,h_1250,al_c,q_80,enc_auto/serama.jpg" alt="MakgulSerama'dan Malezya Serama">
+        <div class="badge"><b>15+ yıl</b><span>serama tecrübesi</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap facts-grid">
+      <div class="fact"><b>2010</b><span>yılından beri yetiştiriyoruz</span></div>
+      <div class="fact"><b>%100</b><span>sadece Malezya Serama</span></div>
+      <div class="fact"><b>Dünyaya</b><span>Türkiye'nin her yerine ve yurt dışına gönderim</span></div>
+    </div>
+  </div>
+
+  <section class="block" id="satis">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Neler satıyoruz</div>
+        <h2>Kuluçkadan damızlığa, her aşamada serama</h2>
+        <p>Stok ve fiyatlar mevsime göre değişiyor. Elimizde ne olduğunu ve güncel fiyatı WhatsApp'tan hemen öğrenebilirsiniz.</p>
+      </div>
+      <div class="offer">
+        <article class="card">
+          <img loading="lazy" src="https://static.wixstatic.com/media/3ebbbc_2681b3b4ecde400b920a120b8c86a0dd~mv2.jpg/v1/fill/w_600,h_600,al_c,q_80,enc_auto/yumurta.jpg" alt="Serama">
+          <div class="body">
+            <h3>Kuluçkalık yumurta</h3>
+            <p>Kendi civcivini çıkarmak isteyenler için damızlık kümeslerimizden toplanan taze yumurtalar.</p>
+            <a href="https://wa.me/905065595746?text=Merhaba%2C%20kulu%C3%A7kal%C4%B1k%20serama%20yumurtas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img loading="lazy" src="https://static.wixstatic.com/media/3ebbbc_ca191628781245c3bb4756fd27fdbe89~mv2.jpg/v1/fill/w_600,h_600,al_c,q_80,enc_auto/civciv.jpg" alt="Serama">
+          <div class="body">
+            <h3>Civciv</h3>
+            <p>Serama ile tanışmanın en keyifli yolu. Bakımı ve beslenmesi için ilk günden destek veriyoruz.</p>
+            <a href="https://wa.me/905065595746?text=Merhaba%2C%20serama%20civciv%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img loading="lazy" src="https://static.wixstatic.com/media/3ebbbc_2d3a3d5d4ffe40ed8366ee33019e7ddf~mv2.jpg/v1/fill/w_600,h_600,al_c,q_80,enc_auto/yetiskin.jpg" alt="Serama">
+          <div class="body">
+            <h3>Genç ve yetişkin</h3>
+            <p>Karakteri ve duruşu belli olmuş kuşlar. Evcil hayvan ya da gösteri için seçerek alabilirsiniz.</p>
+            <a href="https://wa.me/905065595746?text=Merhaba%2C%20gen%C3%A7%2Fyeti%C5%9Fkin%20serama%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img loading="lazy" src="https://static.wixstatic.com/media/3ebbbc_5abf15314a294ca09fedae06e4ad1567~mv2.jpg/v1/fill/w_600,h_600,al_c,q_80,enc_auto/damizlik.jpg" alt="Serama">
+          <div class="body">
+            <h3>Damızlık takım</h3>
+            <p>Kendi üretimine başlamak isteyenler için birbirine uygun seçilmiş horoz ve tavuklar.</p>
+            <a href="https://wa.me/905065595746?text=Merhaba%2C%20dam%C4%B1zl%C4%B1k%20serama%20tak%C4%B1m%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a>
+          </div>
+        </article>
+      </div>
+      <p class="note">Yurt dışından mı yazıyorsunuz? <a href="https://wa.me/905065595746?text=Hello%2C%20I%27m%20interested%20in%20Malaysian%20Serama." target="_blank" rel="noopener">We ship abroad, message us on WhatsApp.</a></p>
+    </div>
+  </section>
+
+  <section class="block why" id="hakkimizda">
+    <div class="wrap why-grid">
+      <img loading="lazy" src="https://static.wixstatic.com/media/3ebbbc_097d329eed89428298b3a23b3422c087~mv2.jpg/v1/fill/w_900,h_900,al_c,q_80,enc_auto/hakkimizda.jpg" alt="MakgulSerama kümesinden bir serama">
+      <div>
+        <div class="eyebrow">Biz kimiz</div>
+        <h2 style="font-size: clamp(32px,4.2vw,46px); color: var(--green); margin-top: 10px;">Tek ırk, tek tutku</h2>
+        <p style="color: var(--soft); font-size: 17px;">MakgulSerama 2010'da kuruldu ve o günden beri sadece Malezya Serama üretiyor. Başka ırkla uğraşmadığımız için tüm vaktimizi bu küçük kuşların seçimine, bakımına ve sağlığına ayırıyoruz.</p>
+        <div class="why-list">
+          <div class="why-item"><i>1</i><div><h3>Sadece serama</h3><p>15 yılı aşkın süredir tek bir ırka odaklanıyoruz.</p></div></div>
+          <div class="why-item"><i>2</i><div><h3>Satıştan sonra da yanınızdayız</h3><p>Bakım, yem ve kuluçka sorularınızı WhatsApp'tan sorabilirsiniz.</p></div></div>
+          <div class="why-item"><i>3</i><div><h3>Türkiye'ye ve dünyaya gönderim</h3><p>Gönderim şeklini ve süresini bulunduğunuz yere göre birlikte planlıyoruz.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="galeri">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Galeri</div>
+        <h2>Kümesimizden kareler</h2>
+        <p>Daha fazlası için Instagram ve YouTube hesaplarımıza bakabilirsiniz.</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+      <div class="videos">
+        <video controls playsinline preload="metadata" src="https://video.wixstatic.com/video/3ebbbc_81b240ae97eb4a559ac2b0a25da52406/file"></video>
+        <video controls playsinline preload="metadata" src="https://video.wixstatic.com/video/3ebbbc_dede6fa323b84ff18425eb33435a6ecb/file"></video>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="sss" style="background: var(--paper);">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Sık sorulanlar</div>
+        <h2>Aklınızdaki sorular</h2>
+      </div>
+      <div class="faq">
+        <details open><summary>Serama nedir?</summary><p>Malezya kökenli, dünyanın en küçük tavuk ırkı olarak bilinen bir süs tavuğu. Yetişkinleri genellikle 500 gramın altındadır. Dik göğüslü duruşu, sakin ve insana alışkın yapısıyla evcil hayvan olarak da çok sevilir.</p></details>
+        <details><summary>Bakımı zor mu, apartmanda beslenir mi?</summary><p>Küçük oldukları için az yer kaplar ve az yem yerler. Bahçede ya da balkonda uygun bir kümeste rahatça bakılabilirler. Soğuğa ve rüzgâra karşı korunaklı bir alan önemli. Detaylı bakım önerilerini satın alırken anlatıyoruz.</p></details>
+        <details><summary>Nasıl sipariş verebilirim?</summary><p>WhatsApp'tan yazmanız yeterli. Elimizdeki kuşları ve yumurtaları fotoğraflarıyla gönderiyor, fiyat ve teslimatı birlikte netleştiriyoruz.</p></details>
+        <details><summary>Bulunduğum şehre gönderim yapıyor musunuz?</summary><p>Evet, Türkiye'nin her yerine ve yurt dışına gönderim yapıyoruz. Gönderim şeklini, süresini ve ücretini bulunduğunuz yere göre WhatsApp'tan konuşalım.</p></details>
+        <details><summary>Kuluçkalık yumurtadan kaç civciv çıkar?</summary><p>Çıkım oranı kuluçka makinesine, sıcaklık ve neme ve yumurtanın yolculuğuna bağlıdır, bu yüzden kesin bir sayı vermek mümkün değil. Kuluçka için ipuçlarımızı yumurtalarla birlikte paylaşıyoruz.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="iletisim">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <div class="eyebrow" style="color: var(--gold);">İletişim</div>
+          <h2 style="margin-top: 10px;">Serama sahibi olmaya hazır mısınız?</h2>
+          <p>En hızlı cevabı WhatsApp'tan veriyoruz. Mustafa Akgül ile doğrudan konuşabilirsiniz.</p>
+          <a class="btn btn-wa" style="margin-top: 8px;" href="https://wa.me/905065595746?text=Merhaba%2C%20serama%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.8 2-1.5.3-.7.3-1.4.2-1.5 0-.2-.2-.2-.5-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg>
+            +90 506 559 57 46
+          </a>
+        </div>
+        <div class="socials">
+          <a href="https://instagram.com/makgul_serama" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram · @makgul_serama</a>
+          <a href="https://www.youtube.com/@makgulserama_1023" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></svg>YouTube · MakgulSerama</a>
+          <a href="https://www.facebook.com/edremit.hobi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6c0-.9.6-1.1 1-1.1h2.6V1H14c-3.9 0-4.8 2.9-4.8 4.8V8H6.5v4h2.8v11H14V12h3.4l.4-4H14z"/></svg>Facebook</a>
+          <a href="mailto:hayturab3@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>hayturab3@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="y"></span> MakgulSerama · Malezya Serama yetiştiriciliği</footer>
+
+<a class="fab" href="https://wa.me/905065595746?text=Merhaba%2C%20serama%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">
+  <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.8 2-1.5.3-.7.3-1.4.2-1.5 0-.2-.2-.2-.5-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg>
+</a>
+
+<div class="lb" id="lb" role="dialog" aria-label="Fotoğraf"><button type="button" aria-label="Kapat">×</button><img alt=""></div>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const base = 'https://static.wixstatic.com/media/';
+  const ids = [
+    '3ebbbc_b770cf6a98f442038e60590422e4514a~mv2.jpg',
+    '3ebbbc_bd3ee76f88334355a4c7ae9d0e26b4c5~mv2.jpg',
+    '3ebbbc_c4bcb56819684476a37274ef84708cfc~mv2.jpg',
+    '3ebbbc_7973ca762e334f4f885bac317d28a1c0~mv2.jpg',
+    '3ebbbc_75150184c53145a4a5653631b999bfd6~mv2.jpg',
+    '3ebbbc_a1035c164fe94bd983f6eb852186c488~mv2.jpg',
+    '3ebbbc_c98e7af744e34146837f02d80682f726~mv2.jpg',
+    '3ebbbc_d0ef167d98a849bcad7ab66e8b19aa7f~mv2.jpg',
+    '3ebbbc_3f61d68b04ba4fb4a4f53cc111d03a7f~mv2.jpg',
+    '3ebbbc_04edd7be197c47b9835129e4f6aa7002~mv2.jpg',
+    '3ebbbc_9e5ebb377e4345e382319a777f4f1e58~mv2.jpg',
+    '3ebbbc_a929d296626d4dcd88168e72a992a02d~mv2.jpg',
+    '3ebbbc_c2aa8c2b38c04e358c83aa251c821cd6~mv2.jpg',
+    '3ebbbc_0661c19799b5441f8ccbaddbd9be03f9~mv2.jpg',
+    '3ebbbc_0f64c2970e474d7ea4a4a2f99ab0d2fc~mv2.jpg',
+    '3ebbbc_0e765ebe85cc4db0a4b44973648c6b74~mv2.jpg',
+    '3ebbbc_0ecfbe4dd1724e0bae6f0823cd329b42~mv2.jpg',
+    '3ebbbc_82f1248f89c4409c886312b57130371d~mv2.jpg',
+    '3ebbbc_1364c3a0047840d198940aa30b4147ab~mv2.jpg'
+  ];
+  const g = document.getElementById('gallery');
+  const lb = document.getElementById('lb');
+  const lbImg = lb.querySelector('img');
+  ids.forEach((id) => {
+    const a = document.createElement('a');
+    a.href = base + id;
+    const img = document.createElement('img');
+    img.loading = 'lazy';
+    img.alt = 'Malezya Serama';
+    img.src = base + id + '/v1/fit/w_600,h_900,q_80,enc_auto/serama.jpg';
+    a.appendChild(img);
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      lbImg.src = base + id + '/v1/fit/w_1600,h_1600,q_85,enc_auto/serama.jpg';
+      lb.classList.add('on');
+    });
+    g.appendChild(a);
+  });
+  lb.addEventListener('click', (e) => { if (e.target !== lbImg) lb.classList.remove('on'); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lb.classList.remove('on'); });
+</script>
+</body>
+</html>
